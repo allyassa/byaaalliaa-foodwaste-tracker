@@ -264,13 +264,13 @@ def waste_rate(data):
 def kerugian(data):
     return (data["dibuang"] * data["biaya"]).sum()
 
-
 def gaya_grafik(fig, tinggi=360):
     fig.update_layout(
         height=tinggi, margin=dict(l=10, r=10, t=40, b=60),
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(255,250,240,0.7)",
         font=dict(family="Poppins, sans-serif", color=TEKS, size=13),
-    legend=dict(orientation="h", y=-0.18, yanchor="top", x=0.5, xanchor="center"), hovermode="x unified",
+        legend=dict(orientation="h", y=-0.18, yanchor="top", x=0.5, xanchor="center"), hovermode="x unified",
+    )
     fig.update_xaxes(showgrid=False)
     fig.update_yaxes(gridcolor="rgba(34,53,43,0.08)", rangemode="tozero")
     return fig
